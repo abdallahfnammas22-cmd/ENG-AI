@@ -3,248 +3,233 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ملتقى توظيف أدوات الذكاء الاصطناعي في تعليم اللغة الإنجليزية</title>
-  <meta name="description" content="منصة تفاعلية عربية لتوظيف الذكاء الاصطناعي في تعلم اللغة الإنجليزية للطلبة والمعلمين." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <title>ملتقى توظيف الذكاء الاصطناعي في تعليم الإنجليزية</title>
+  <meta name="description" content="منصة تفاعلية لتوظيف الذكاء الاصطناعي في تعليم اللغة الإنجليزية للطلبة العرب والمعلمين." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div id="loader" class="loader">
-    <div class="loader-card">
-      <div class="loader-logo-wrap">
-        <img src="assets/moe-logo.png" alt="شعار وزارة التربية والتعليم الأردنية" />
+  <div class="site-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#top">
+        <span class="brand-logo"><img src="assets/moe-logo.jpg" alt="شعار وزارة التربية والتعليم الأردنية" /></span>
+        <span class="brand-copy">
+          <small>وزارة التربية والتعليم</small>
+          <strong>ENG-AI</strong>
+          <em>تعلم الإنجليزية بالذكاء الاصطناعي</em>
+        </span>
+      </a>
+
+      <div class="sidebar-search">
+        <input id="navSearch" type="search" placeholder="ابحث عن سؤال أو ورقة عمل..." />
       </div>
-      <h2>ملتقى توظيف أدوات الذكاء الاصطناعي</h2>
-      <p>في تعليم اللغة الإنجليزية</p>
-      <div class="loader-bar"><span></span></div>
-    </div>
-  </div>
 
-  <aside class="sidebar" id="sidebar">
-    <div class="brand">
-      <div class="brand-logo"><img src="assets/moe-logo.png" alt="شعار الوزارة" /></div>
-      <div>
-        <strong>AI English</strong>
-        <span>منصة تفاعلية تعليمية</span>
+      <nav class="sidebar-nav" id="mainNav">
+        <a href="#top" class="active">الرئيسية</a>
+        <a href="#assistant">المساعد الذكي</a>
+        <a href="#question-bank">بنك الأسئلة</a>
+        <a href="#worksheets">أوراق العمل</a>
+        <a href="#lab">المختبر</a>
+        <a href="#contact">التواصل</a>
+      </nav>
+
+      <div class="sidebar-card">
+        <h3>كيف يعمل؟</h3>
+        <ul>
+          <li>يحدد الطالب نوع المهارة أولًا.</li>
+          <li>يختار أسلوب الإجابة المناسب.</li>
+          <li>يحصل على تدريب سريع أو شرح أو سؤال متابعة.</li>
+        </ul>
       </div>
-    </div>
 
-    <div class="sidebar-search">
-      <i class="fas fa-search"></i>
-      <input id="quickSearch" type="text" placeholder="ابحث سريعًا عن سؤال أو ورقة عمل..." />
-    </div>
-
-    <nav>
-      <a href="#home" class="nav-link active" data-section="home"><i class="fas fa-house"></i><span>الرئيسية</span></a>
-      <a href="#assistant" class="nav-link" data-section="assistant"><i class="fas fa-robot"></i><span>المساعد الذكي</span></a>
-      <a href="#categories" class="nav-link" data-section="categories"><i class="fas fa-layer-group"></i><span>الفئات والأسئلة</span></a>
-      <a href="#worksheets" class="nav-link" data-section="worksheets"><i class="fas fa-file-lines"></i><span>أوراق العمل</span></a>
-      <a href="#path" class="nav-link" data-section="path"><i class="fas fa-route"></i><span>مسار التعلم</span></a>
-      <a href="#prompts" class="nav-link" data-section="prompts"><i class="fas fa-wand-magic-sparkles"></i><span>قوالب جاهزة</span></a>
-      <a href="#dashboard" class="nav-link" data-section="dashboard"><i class="fas fa-chart-line"></i><span>لوحة التقدم</span></a>
-      <a href="#contact" class="nav-link" data-section="contact"><i class="fas fa-envelope"></i><span>التواصل</span></a>
-    </nav>
-
-    <div class="sidebar-footer">
-      <div class="mini-user">
-        <div class="mini-avatar">EN</div>
-        <div>
-          <strong>طالب / معلم</strong>
-          <span>تعلم تفاعلي مباشر</span>
+      <div class="sidebar-card ideas-card">
+        <h3>أفكار جاهزة</h3>
+        <div class="idea-tags">
+          <button type="button" data-prompt="speaking about hobbies">speaking about hobbies</button>
+          <button type="button" data-prompt="correct my paragraph">correct my paragraph</button>
+          <button type="button" data-prompt="daily routine">daily routine</button>
+          <button type="button" data-prompt="present simple">present simple</button>
         </div>
       </div>
-    </div>
-  </aside>
+    </aside>
 
-  <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة"><i class="fas fa-bars"></i></button>
+    <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="فتح القائمة">☰</button>
 
-  <main class="main-content">
-    <section id="home" class="section active">
-      <div class="hero">
-        <div class="hero-bg"></div>
-        <div class="hero-content">
-          <div class="hero-chip"><i class="fas fa-bolt"></i> تجربة تعليمية تفاعلية تشبه أسلوب الموقع المرجعي</div>
-          <h1>تعلم الإنجليزية بذكاء<br><span>وبأسلوب حيّ وتفاعلي</span></h1>
+    <main class="main-content" id="top">
+      <section class="hero">
+        <div class="hero-content reveal">
+          <span class="hero-pill">منصة مدرسية تفاعلية</span>
+          <h1>تم تحديث الموقع مع <span>الشعار الجديد</span> وتحسين الأزرار والتفاعل بالكامل</h1>
           <p>
-            موقع مطوّر خصيصًا للطلبة العرب، يقدّم تجربة أقرب للمنصات الحديثة: بحث فعّال، مساعد ذكي،
-            أسئلة مصنّفة، أوراق عمل، ولوحة تقدم تجعل المستخدم يتفاعل مع المحتوى بدل مجرد القراءة فقط.
+            هذه النسخة أقرب لأسلوب المواقع الحديثة التي أرسلتها: واجهة جانبية، أقسام واضحة، مساعد ذكي تفاعلي،
+            وبحث سريع يساعد الطالب على الوصول إلى السؤال أو ورقة العمل أو المهارة المناسبة فورًا.
           </p>
           <div class="hero-actions">
-            <button class="btn btn-primary" data-go="assistant"><i class="fas fa-robot"></i> جرّب المساعد الذكي</button>
-            <button class="btn btn-outline" data-go="categories"><i class="fas fa-circle-question"></i> ابدأ بالأسئلة</button>
+            <a class="btn btn-primary" href="#assistant">ابدأ مع المساعد الذكي</a>
+            <a class="btn btn-secondary" href="#question-bank">استعرض بنك الأسئلة</a>
           </div>
-          <div class="hero-meta">
-            <span><i class="fas fa-user-gear"></i> تصميم وتطوير: فريد سعيد نماس</span>
-            <span><i class="fas fa-user-tie"></i> إشراف: حسن بني يونس</span>
-            <span><i class="fas fa-chalkboard-user"></i> بالتعاون مع: علي بني يونس</span>
+          <div class="hero-stats">
+            <article><strong>4</strong><span>فئات رئيسية</span></article>
+            <article><strong>80</strong><span>سؤالًا تدريبيًا</span></article>
+            <article><strong>10</strong><span>أوراق عمل</span></article>
           </div>
         </div>
-        <div class="hero-stats">
-          <div class="stat-card"><strong data-target="4">0</strong><span>فئات رئيسية</span></div>
-          <div class="stat-card"><strong data-target="80">0</strong><span>سؤالاً تفاعليًا</span></div>
-          <div class="stat-card"><strong data-target="10">0</strong><span>أوراق عمل</span></div>
-          <div class="stat-card"><strong data-target="6">0</strong><span>أدوات استخدام</span></div>
+        <div class="hero-panel reveal delay-1">
+          <img src="assets/moe-logo.jpg" alt="شعار الوزارة" class="hero-logo" />
+          <div class="hero-panel-copy">
+            <h2>ملتقى توظيف أدوات الذكاء الاصطناعي</h2>
+            <p>في تعليم اللغة الإنجليزية</p>
+          </div>
         </div>
-      </div>
+      </section>
 
-      <div class="content-wrap">
-        <h2 class="section-title">الوصول السريع</h2>
-        <div class="quick-grid">
-          <button class="quick-card" data-go="assistant"><i class="fas fa-comments"></i><h3>اسأل وتعلم</h3><p>أسئلة وأجوبة بطريقة حوارية.</p></button>
-          <button class="quick-card" data-go="categories"><i class="fas fa-book-open-reader"></i><h3>اختر مهارة</h3><p>مفردات، قواعد، محادثة، كتابة.</p></button>
-          <button class="quick-card" data-go="worksheets"><i class="fas fa-file-arrow-down"></i><h3>أوراق عمل</h3><p>نماذج أصلية جاهزة للاستخدام.</p></button>
-          <button class="quick-card" data-go="dashboard"><i class="fas fa-chart-pie"></i><h3>تابع تقدمك</h3><p>اعرف أين تحتاج دعمًا أكثر.</p></button>
+      <section class="assistant-section reveal" id="assistant">
+        <div class="section-heading">
+          <span class="section-kicker">المساعد الذكي التفاعلي</span>
+          <h2>واجهة أجمل وإجابات تتغير حسب نوع السؤال</h2>
+          <p>اختر نوع الطلب، ثم اكتب سؤالك، وسيعطيك الموقع ردًا مناسبًا: شرح، تصحيح، أسئلة تدريبية، أو خطوات كتابة.</p>
         </div>
-      </div>
-    </section>
 
-    <section id="assistant" class="section">
-      <div class="section-header">
-        <h1><i class="fas fa-robot"></i> المساعد الذكي التفاعلي</h1>
-        <p>المستخدم يختار نوع السؤال، ثم تظهر له إجابة مناسبة مع اقتراح متابعة مختلفة.</p>
-      </div>
-      <div class="content-wrap assistant-layout">
-        <div class="assistant-panel">
-          <div class="assistant-controls">
-            <select id="assistantMode" class="form-select">
-              <option value="explain">اشرح لي الفكرة</option>
-              <option value="practice">أعطني تدريبًا</option>
-              <option value="correct">صحّح لي جملة</option>
-              <option value="speak">درّبني على المحادثة</option>
-            </select>
-            <input id="assistantInput" class="form-input" type="text" placeholder="مثال: explain present simple / correct I am go school" />
-            <button id="assistantAskBtn" class="btn btn-primary"><i class="fas fa-paper-plane"></i> توليد الإجابة</button>
+        <div class="assistant-grid">
+          <div class="assistant-chat card-dark">
+            <div class="assistant-toolbar">
+              <button class="btn action-btn" id="generateAnswer" type="button">توليد الإجابة</button>
+              <input id="assistantInput" type="text" placeholder="اكتب سؤالك هنا..." />
+              <select id="assistantMode">
+                <option value="arabic_explain">اشرح بالعربي</option>
+                <option value="correct">صحح كتابتي</option>
+                <option value="questions">اعطني أسئلة تدريب</option>
+                <option value="paragraph">اكتب فقرة قصيرة</option>
+                <option value="speaking">ساعدني في المحادثة</option>
+              </select>
+            </div>
+
+            <div class="assistant-suggestions" id="assistantSuggestions">
+              <button type="button" data-suggest="Explain present simple in Arabic.">Explain present simple in Arabic.</button>
+              <button type="button" data-suggest="Give me 5 speaking questions about school.">Give me 5 speaking questions about school.</button>
+              <button type="button" data-suggest="Correct: She go to school every day.">Correct: She go to school every day.</button>
+              <button type="button" data-suggest="Help me write a short paragraph about my family.">Help me write a short paragraph about my family.</button>
+            </div>
+
+            <div class="chat-window" id="chatWindow">
+              <div class="message bot">
+                <div class="bubble">
+                  أهلاً بك. اختر نوع السؤال من الأعلى، ثم اكتب طلبك. سأعطيك إجابة مناسبة للمستوى المدرسي.
+                </div>
+              </div>
+            </div>
           </div>
-          <div class="assistant-suggestions" id="assistantSuggestions"></div>
-          <div class="assistant-chat" id="assistantChat">
-            <div class="message bot">
-              <div class="avatar"><i class="fas fa-robot"></i></div>
-              <div class="bubble">مرحبًا! اختر نوع المساعدة واكتب سؤالك، وسأعرض لك إجابة تفاعلية مع متابعة مناسبة.</div>
+
+          <div class="assistant-side">
+            <div class="card-dark side-mini">
+              <h3>تدريب سريع</h3>
+              <ol>
+                <li>Complete: She ___ to school every day.</li>
+                <li>Write one sentence about your hobby.</li>
+                <li>Ask a question using Do.</li>
+              </ol>
+              <p>بعد أن تجيب، قارن إجابتك مع قاعدة الدرس.</p>
+            </div>
+            <div class="card-dark side-mini">
+              <h3>أنماط الإجابة</h3>
+              <div class="mode-list">
+                <span>شرح مبسط</span>
+                <span>تصحيح مباشر</span>
+                <span>أسئلة متابعة</span>
+                <span>فقرة نموذجية</span>
+                <span>محادثة قصيرة</span>
+              </div>
             </div>
           </div>
         </div>
-        <div class="assistant-side-cards">
-          <div class="glass-card">
-            <h3>كيف يعمل؟</h3>
-            <ul>
-              <li>يفهم هدف الطالب أولًا.</li>
-              <li>يجيب بطريقة مناسبة للمستوى.</li>
-              <li>يقترح سؤال متابعة أو تمرينًا قصيرًا.</li>
-            </ul>
-          </div>
-          <div class="glass-card">
-            <h3>أفكار جاهزة</h3>
-            <div class="idea-tags">
-              <button class="tag-btn">present simple</button>
-              <button class="tag-btn">daily routine</button>
-              <button class="tag-btn">correct my paragraph</button>
-              <button class="tag-btn">speaking about hobbies</button>
-            </div>
-          </div>
+      </section>
+
+      <section class="section reveal" id="question-bank">
+        <div class="section-heading">
+          <span class="section-kicker">بنك الأسئلة</span>
+          <h2>أربع فئات منظمة مع بحث سريع</h2>
+          <p>يمكنك الآن البحث من الشريط الجانبي أو من هذا القسم. تم تحسين شكل الأزرار وبطاقات الأسئلة لتكون أوضح وأسهل.</p>
         </div>
-      </div>
-    </section>
 
-    <section id="categories" class="section">
-      <div class="section-header">
-        <h1><i class="fas fa-layer-group"></i> الفئات التعليمية</h1>
-        <p>أربع فئات رئيسية، وفي كل فئة 20 سؤالًا يمكن استعراضها والتفاعل معها.</p>
-      </div>
-      <div class="content-wrap">
-        <div class="category-tabs" id="categoryTabs"></div>
-        <div class="category-summary" id="categorySummary"></div>
-        <div class="question-grid" id="questionGrid"></div>
-      </div>
-    </section>
+        <div class="search-row">
+          <input id="siteSearch" type="search" placeholder="ابحث عن سؤال أو مهارة أو كلمة..." />
+          <button class="btn btn-primary" id="clearSearch" type="button">مسح</button>
+        </div>
+        <div class="filter-row" id="filters">
+          <button class="filter-btn active" type="button" data-filter="all">الكل</button>
+          <button class="filter-btn" type="button" data-filter="vocabulary">المفردات</button>
+          <button class="filter-btn" type="button" data-filter="grammar">القواعد</button>
+          <button class="filter-btn" type="button" data-filter="reading">القراءة</button>
+          <button class="filter-btn" type="button" data-filter="writing">الكتابة والمحادثة</button>
+        </div>
+        <p class="search-status" id="searchStatus">اكتب كلمة للبحث داخل الأسئلة وأوراق العمل.</p>
+        <div class="category-grid" id="questionCategories"></div>
+      </section>
 
-    <section id="worksheets" class="section">
-      <div class="section-header">
-        <h1><i class="fas fa-file-lines"></i> أوراق العمل</h1>
-        <p>عشرة نماذج أصلية جاهزة للطباعة أو التعديل داخل الحصة.</p>
-      </div>
-      <div class="content-wrap">
+      <section class="section reveal" id="worksheets">
+        <div class="section-heading">
+          <span class="section-kicker">أوراق العمل</span>
+          <h2>10 نماذج جاهزة بشكل أفضل</h2>
+          <p>تم تنسيق البطاقات والأزرار بشكل أوضح لتبدو أقرب للمواقع الاحترافية الحديثة.</p>
+        </div>
         <div class="worksheet-grid" id="worksheetGrid"></div>
-      </div>
-    </section>
+      </section>
 
-    <section id="path" class="section">
-      <div class="section-header">
-        <h1><i class="fas fa-route"></i> مسار تعلم تفاعلي</h1>
-        <p>رحلة واضحة تجعل الطالب يعرف من أين يبدأ، وماذا يفعل بعد كل خطوة.</p>
-      </div>
-      <div class="content-wrap">
-        <div class="timeline">
-          <div class="timeline-item"><span>1</span><div><h3>شاهد الشرح</h3><p>ابدأ بفكرة قصيرة أو تعريف مبسط.</p></div></div>
-          <div class="timeline-item"><span>2</span><div><h3>اسأل المساعد</h3><p>اكتب سؤالك بصياغتك واحصل على تفسير أقرب لك.</p></div></div>
-          <div class="timeline-item"><span>3</span><div><h3>حل سؤالين أو ثلاثة</h3><p>تطبيق سريع قبل الانتقال لمرحلة أصعب.</p></div></div>
-          <div class="timeline-item"><span>4</span><div><h3>استخدم ورقة العمل</h3><p>مارس القراءة أو الكتابة أو المفردات بشكل منظم.</p></div></div>
-          <div class="timeline-item"><span>5</span><div><h3>راجع التقدم</h3><p>شاهد ما أنجزته وما الذي يحتاج تركيزًا أكثر.</p></div></div>
+      <section class="section reveal" id="lab">
+        <div class="section-heading">
+          <span class="section-kicker">المختبر</span>
+          <h2>تفاعل سريع للمفردات والقواعد</h2>
         </div>
-      </div>
-    </section>
-
-    <section id="prompts" class="section">
-      <div class="section-header">
-        <h1><i class="fas fa-wand-magic-sparkles"></i> قوالب جاهزة للاستخدام</h1>
-        <p>انسخ القالب وعدله بسرعة للمعلم أو الطالب.</p>
-      </div>
-      <div class="content-wrap prompt-grid">
-        <div class="prompt-card"><h3>لشرح قاعدة</h3><p>Explain the rule of __________ in simple English and Arabic, then give me 5 examples and 3 exercises.</p></div>
-        <div class="prompt-card"><h3>لتصحيح فقرة</h3><p>Correct this paragraph, explain my mistakes simply, and give me a better version that keeps my meaning.</p></div>
-        <div class="prompt-card"><h3>للمحادثة</h3><p>Act like an English speaking partner for an Arab student. Ask one question at a time and wait for my answer.</p></div>
-        <div class="prompt-card"><h3>لورقة عمل</h3><p>Create a worksheet for grade ___ about ___ with vocabulary, gap-fill, speaking questions, and short writing.</p></div>
-      </div>
-    </section>
-
-    <section id="dashboard" class="section">
-      <div class="section-header">
-        <h1><i class="fas fa-chart-line"></i> لوحة التقدم</h1>
-        <p>عرض بصري بسيط يشعر المستخدم أنه يتحرك ويتقدم داخل الموقع.</p>
-      </div>
-      <div class="content-wrap dashboard-grid">
-        <div class="dash-card big">
-          <h3>التقدم حسب المهارة</h3>
-          <div class="progress-list">
-            <div class="progress-item"><span>المفردات</span><div class="bar"><div style="width:78%"></div></div><strong>78%</strong></div>
-            <div class="progress-item"><span>القواعد</span><div class="bar"><div style="width:64%"></div></div><strong>64%</strong></div>
-            <div class="progress-item"><span>المحادثة</span><div class="bar"><div style="width:52%"></div></div><strong>52%</strong></div>
-            <div class="progress-item"><span>الكتابة</span><div class="bar"><div style="width:70%"></div></div><strong>70%</strong></div>
-          </div>
+        <div class="interactive-grid">
+          <article class="card">
+            <h3>بطاقات مفردات</h3>
+            <div class="flashcards" id="flashcards"></div>
+          </article>
+          <article class="card">
+            <h3>تبويبات تعليمية</h3>
+            <div class="tabs">
+              <div class="tab-buttons">
+                <button class="tab-btn active" type="button" data-tab="grammarTab">القواعد</button>
+                <button class="tab-btn" type="button" data-tab="speakingTab">المحادثة</button>
+                <button class="tab-btn" type="button" data-tab="writingTab">الكتابة</button>
+              </div>
+              <div class="tab-panel active" id="grammarTab">
+                <p><strong>Present Simple:</strong> I study English every day.</p>
+                <p><strong>Present Continuous:</strong> I am studying English now.</p>
+              </div>
+              <div class="tab-panel" id="speakingTab">
+                <ul class="simple-list">
+                  <li>Introduce yourself in 5 sentences.</li>
+                  <li>Talk about your school day.</li>
+                  <li>Ask your friend about hobbies.</li>
+                </ul>
+              </div>
+              <div class="tab-panel" id="writingTab">
+                <p>Write 6 sentences about how technology helps you learn English.</p>
+              </div>
+            </div>
+          </article>
         </div>
-        <div class="dash-card small"><h3>الأسئلة المجابة</h3><div class="metric">36</div><p>من أصل 80 سؤالًا</p></div>
-        <div class="dash-card small"><h3>أوراق العمل المنجزة</h3><div class="metric">4</div><p>يمكنك الانتقال للورقة الخامسة</p></div>
-        <div class="dash-card small"><h3>أفضل مهارة</h3><div class="metric">Vocabulary</div><p>استمر في هذا المستوى</p></div>
-        <div class="dash-card small"><h3>المهارة التي تحتاج دعمًا</h3><div class="metric">Speaking</div><p>جرّب المحادثة يوميًا 5 دقائق</p></div>
-      </div>
-    </section>
+      </section>
 
-    <section id="contact" class="section">
-      <div class="section-header">
-        <h1><i class="fas fa-envelope"></i> تواصل وملاحظات</h1>
-        <p>واجهة بسيطة ليكتب المستخدم ملاحظته أو طلبه القادم.</p>
-      </div>
-      <div class="content-wrap contact-layout">
-        <div class="contact-card">
-          <h3>أرسل ملاحظتك</h3>
-          <input class="form-input" type="text" placeholder="اسمك" />
-          <input class="form-input" type="text" placeholder="الموضوع" />
-          <textarea class="form-textarea" rows="6" placeholder="اكتب رسالتك أو اقتراحك..."></textarea>
-          <button id="sendMessageBtn" class="btn btn-primary"><i class="fas fa-paper-plane"></i> إرسال</button>
+      <section class="section reveal" id="contact">
+        <div class="section-heading">
+          <span class="section-kicker">التواصل</span>
+          <h2>نسخة جاهزة للتبديل على الموقع الحالي</h2>
+          <p>يمكنك رفع الملفات الجديدة مباشرة بدل النسخة الموجودة في الرابط الحالي، مع الحفاظ على نفس اسم الصفحة الرئيسية.</p>
         </div>
-        <div class="contact-card">
-          <h3>معلومات المنصة</h3>
-          <div class="info-row"><i class="fas fa-school"></i><span>ملتقى توظيف أدوات الذكاء الاصطناعي في تعليم اللغة الإنجليزية</span></div>
-          <div class="info-row"><i class="fas fa-location-dot"></i><span>الأردن</span></div>
-          <div class="info-row"><i class="fas fa-laptop-code"></i><span>نسخة تفاعلية قابلة للنشر على GitHub Pages</span></div>
+        <div class="contact-box card">
+          <p><strong>مهم:</strong> تم وضع الشعار الجديد داخل الموقع، وتحسين الأزرار والواجهة التفاعلية، وإصلاح عناصر البحث والتنقل.</p>
         </div>
-      </div>
-    </section>
-  </main>
+      </section>
 
-  <div id="toast" class="toast"></div>
+      <footer class="site-footer">
+        <p>إعداد: فريد سعيد نماس — إشراف: حسن بني يونس — بالتعاون مع علي بني يونس</p>
+      </footer>
+    </main>
+  </div>
 
   <script src="script.js"></script>
 </body>
